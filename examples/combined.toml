@@ -1,0 +1,32 @@
+format_version = 3
+token = "REPLACE_WITH_PURCHASED_TOKEN"
+
+[[components.selections]]
+file = "protein.pdb"
+models = [1]
+protein_selection = "protein"
+
+[[components.selections]]
+file = "ligand.sdf"
+models = [1]
+ligand_selection = "all"
+
+[protein]
+orient = true
+
+[membrane]
+size_nm = 6.0
+xy_margin_nm = 1.0
+normalization = "leaflet"
+lipid_weights = [
+    { id = "POPC", lower = 80.0, upper = 70.0 },
+    { id = "CHL1", lower = 20.0, upper = 30.0 },
+]
+
+[assembly]
+add_solvent = true
+water_clearance_nm = 1.0
+salt = "NaCl"
+concentration_molar = 0.15
+neutralize = true
+waters_per_lipid = 50.0

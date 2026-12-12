@@ -1,0 +1,29 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.yesint/molar-builder-mcp",
+  "title": "MolAR Builder",
+  "description": "Build GROMACS systems with proteins, ligands, glycans and lipid membranes via MolAR Builder.",
+  "repository": {
+    "url": "https://github.com/yesint/molar_builder_mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://molar-builder-rust-production-439771002960.europe-west1.run.app/mcp",
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "molar-builder-mcp",
+      "version": "0.1.0",
+      "runtimeHint": "uvx",
+      "transport": {"type": "stdio"},
+      "environmentVariables": [
+        {
+          "name": "MOLAR_PROJECT_ROOT",
+          "description": "Absolute project directory on this computer. Defaults to the working directory.",
+          "isRequired": false,
+          "format": "string"
+        }
+      ]
+    }
+  ]
+}

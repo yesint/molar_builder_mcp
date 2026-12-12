@@ -1,0 +1,17 @@
+format_version = 3
+token = "REPLACE_WITH_PURCHASED_TOKEN"
+
+[[components.selections]]
+file = "protein.pdb"
+models = [1]
+protein_selection = "protein"
+
+[protein]
+orient = false
+
+[assembly]
+add_solvent = true
+water_clearance_nm = 1.0
+salt = "NaCl"
+concentration_molar = 0.15
+neutralize = true

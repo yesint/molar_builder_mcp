@@ -1,0 +1,83 @@
+name: Test and publish
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Check release metadata
+        run: |
+          python - <<'PY'
+          import json, os, pathlib, tomllib
+          project = tomllib.loads(pathlib.Path("pyproject.toml").read_text())["project"]
+          manifest = json.loads(pathlib.Path("server.json").read_text())
+          package = manifest["packages"][0]
+          assert package["identifier"] == project["name"]
+          assert manifest["version"] == package["version"] == project["version"]
+          assert f'mcp-name: {manifest["name"]}' in pathlib.Path("README.md").read_text()
+          if os.environ["GITHUB_REF_TYPE"] == "tag":
+              assert os.environ["GITHUB_REF_NAME"] == "v" + project["version"]
+          PY
+      - name: Build and test the installed wheel
+        run: |
+          python -m pip install build twine
+          python -m build
+          python -m twine check --strict dist/*
+          python -m pip install dist/*.whl
+          python -m unittest discover -s tests -v
+          molar-builder --help
+          molar-builder-mcp --help
+      - uses: actions/upload-artifact@v4
+        with:
+          name: distributions
+          path: dist/
+          if-no-files-found: error
+
+  pypi:
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: build
+    runs-on: ubuntu-latest
+    environment: pypi
+    permissions:
+      id-token: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: distributions
+          path: dist/
+      - uses: pypa/gh-action-pypi-publish@release/v1
+
+  registry:
+    needs: pypi
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Verify the registry publisher
+        run: |
+          curl -fsSL --retry 3 https://github.com/modelcontextprotocol/registry/releases/download/v1.8.26/mcp-publisher_linux_amd64.tar.gz -o publisher.tar.gz
+          echo '0236fbded8db89b856ac1497158895350e29343e57d6106647ee30cd570af2e6  publisher.tar.gz' | sha256sum --check
+          tar -xzf publisher.tar.gz mcp-publisher
+          ./mcp-publisher validate
+      - name: Publish the indexed PyPI version
+        run: |
+          curl -fsS --retry 12 --retry-delay 10 --retry-all-errors "https://pypi.org/pypi/molar-builder-mcp/${GITHUB_REF_NAME#v}/json" -o /dev/null
+          ./mcp-publisher login github-oidc
+          ./mcp-publisher publish

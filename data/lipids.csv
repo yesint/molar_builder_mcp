@@ -1,0 +1,731 @@
+id,name,family,subfamily,group,tails,area_nm2
+LNACL1,LNACL1,Phospholipids,CL,CL (cardiolipin) Lipids,"18:2,18:2 / 18:3,18:2",1.3
+LNACL2,LNACL2,Phospholipids,CL,CL (cardiolipin) Lipids,"18:2,18:2 / 18:3,18:2",1.3
+LNBCL1,LNBCL1,Phospholipids,CL,CL (cardiolipin) Lipids,"18:3,18:2 / 18:2,18:2",1.3
+LNBCL2,LNBCL2,Phospholipids,CL,CL (cardiolipin) Lipids,"18:3,18:2 / 18:2,18:2",1.3
+LNCCL1,LNCCL1,Phospholipids,CL,CL (cardiolipin) Lipids,"18:2,18:2 / 18:2,18:3",1.3
+LNCCL2,LNCCL2,Phospholipids,CL,CL (cardiolipin) Lipids,"18:2,18:2 / 18:2,18:3",1.3
+LNDCL1,LNDCL1,Phospholipids,CL,CL (cardiolipin) Lipids,"18:2,18:3 / 18:2,18:2",1.3
+LNDCL2,LNDCL2,Phospholipids,CL,CL (cardiolipin) Lipids,"18:2,18:3 / 18:2,18:2",1.3
+LOACL1,LOACL1,Phospholipids,CL,CL (cardiolipin) Lipids,"18:2,18:2 / 18:1,18:2",1.3
+LOACL2,LOACL2,Phospholipids,CL,CL (cardiolipin) Lipids,"18:2,18:2 / 18:1,18:2",1.3
+LOCCL1,LOCCL1,Phospholipids,CL,CL (cardiolipin) Lipids,"18:2,18:2 / 18:2,18:1",1.3
+LOCCL2,LOCCL2,Phospholipids,CL,CL (cardiolipin) Lipids,"18:2,18:2 / 18:2,18:1",1.3
+PAICL2,PAICL2,Phospholipids,CL,CL (cardiolipin) Lipids,"16:0,16:0 / a15:0,a15:0",1.3
+PMCL1,PMCL1,Phospholipids,CL,CL (cardiolipin) Lipids,"16:0,16:0 / 16:0,16:0",1.3
+PMCL2,PMCL2,Phospholipids,CL,CL (cardiolipin) Lipids,"16:0,16:0 / 16:0,16:0",1.3
+POCL1,POCL1,Phospholipids,CL,CL (cardiolipin) Lipids,"16:0,16:0 / 20:0,20:0",1.3
+POCL2,POCL2,Phospholipids,CL,CL (cardiolipin) Lipids,"16:0,16:0 / 20:0,20:0",1.3
+PVCL2,PVCL2,Phospholipids,CL,CL (cardiolipin) Lipids,"16:0,16:0 / 18:1,18:1",1.3
+TLCL1,TLCL1,Phospholipids,CL,CL (cardiolipin) Lipids,"18:2,18:2 / 18:2,18:2",1.321
+TLCL2,TLCL2,Phospholipids,CL,CL (cardiolipin) Lipids,"18:2,18:2 / 18:2,18:2",1.367
+TMCL1,TMCL1,Phospholipids,CL,CL (cardiolipin) Lipids,"14:0,14:0 / 14:0,14:0",1.3
+TMCL2,TMCL2,Phospholipids,CL,CL (cardiolipin) Lipids,"14:0,14:0 / 14:0,14:0",1.121
+TOCL1,TOCL1,Phospholipids,CL,CL (cardiolipin) Lipids,"18:1,18:1 / 18:1,18:1",1.261
+TOCL2,TOCL2,Phospholipids,CL,CL (cardiolipin) Lipids,"18:1,18:1 / 18:1,18:1",1.297
+TYCL1,TYCL1,Phospholipids,CL,CL (cardiolipin) Lipids,"16:1,16:1 / 16:1,16:1",1.29
+TYCL2,TYCL2,Phospholipids,CL,CL (cardiolipin) Lipids,"16:1,16:1 / 16:1,16:1",1.305
+APC,APC,Phospholipids,Lysophosphatidylcholines,Lysophosphatidylcholines,20:4,0.6825239
+IPC,IPC,Phospholipids,Lysophosphatidylcholines,Lysophosphatidylcholines,18:2,0.6127078
+OPC,OPC,Phospholipids,Lysophosphatidylcholines,Lysophosphatidylcholines,18:1,0.4987205
+UPC,UPC,Phospholipids,Lysophosphatidylcholines,Lysophosphatidylcholines,22:6,0.6843334
+DAPA,DAPA,Phospholipids,PA,PUFA (polyunsaturated fatty acid) Esterified Lipids,20:4 / 20:4,0.728
+DEPA,DEPA,Phospholipids,PA,PA (phosphatidic acid) Lipids,22:1 / 22:1,0.674
+DGPA,DGPA,Phospholipids,PA,PA (phosphatidic acid) Lipids,20:1 / 20:1,0.674
+DIPA,DIPA,Phospholipids,PA,PUFA (polyunsaturated fatty acid) Esterified Lipids,18:3 / 18:3,0.674
+DLPA,DLPA,Phospholipids,PA,PA (phosphatidic acid) Lipids,12:0 / 12:0,0.572
+DMPA,DMPA,Phospholipids,PA,PA (phosphatidic acid) Lipids,14:0 / 14:0,0.635
+DNPA,DNPA,Phospholipids,PA,PA (phosphatidic acid) Lipids,24:1 / 24:1,0.674
+DOPA,DOPA,Phospholipids,PA,PA (phosphatidic acid) Lipids,18:1 / 18:1,0.648
+DPPA,DPPA,Phospholipids,PA,PA (phosphatidic acid) Lipids,16:0 / 16:0,0.63
+DSPA,DSPA,Phospholipids,PA,PA (phosphatidic acid) Lipids,18:0 / 18:0,0.618
+DTPA,DTPA,Phospholipids,PA,PUFA (polyunsaturated fatty acid) Esterified Lipids,16:3 / 16:3,0.674
+DYPA,DYPA,Phospholipids,PA,PA (phosphatidic acid) Lipids,16:1 / 16:1,0.674
+LLPA,LLPA,Phospholipids,PA,PUFA (polyunsaturated fatty acid) Esterified Lipids,18:2 / 18:3,0.674
+PAPA,PAPA,Phospholipids,PA,PUFA (polyunsaturated fatty acid) Esterified Lipids,16:0 / 20:4,0.6
+PLEPA,PLePA,Phospholipids,PA,PUFA (polyunsaturated fatty acid) Esterified Lipids,16:0 / 18:3,0.6
+PLPA,PLPA,Phospholipids,PA,PA (phosphatidic acid) Lipids,16:0 / 18:2,0.674
+POPA,POPA,Phospholipids,PA,PA (phosphatidic acid) Lipids,16:0 / 18:1,0.601
+PSPA,PSPA,Phospholipids,PA,PA (phosphatidic acid) Lipids,16:0 / 18:0,0.6
+SAPA,SAPA,Phospholipids,PA,PUFA (polyunsaturated fatty acid) Esterified Lipids,18:0 / 20:4,0.662
+SDPA,SDPA,Phospholipids,PA,PUFA (polyunsaturated fatty acid) Esterified Lipids,18:0 / 22:6,0.662
+SLPA,SLPA,Phospholipids,PA,PA (phosphatidic acid) Lipids,18:0 / 18:2,0.674
+SOPA,SOPA,Phospholipids,PA,PA (phosphatidic acid) Lipids,18:0 / 18:1,0.588
+TIPA,TIPA,Phospholipids,PA,PUFA (polyunsaturated fatty acid) Esterified Lipids,18:3 / 16:3,0.674
+YOPA,YOPA,Phospholipids,PA,PA (phosphatidic acid) Lipids,16:1 / 18:1,0.78
+AIPC,AIPC,Phospholipids,PC,Bacterial Lipids,1ME14:0 / 1ME14:0,0.61
+APPC,APPC,Phospholipids,PC,Bacterial Lipids,16:0 / 1ME15:0,0.611
+CPS04A,CPS04A,Phospholipids,PC,Oxidized Lipids,16:0 / 4:0,0.67
+CPS04C,CPS04C,Phospholipids,PC,Oxidized Lipids,16:0 / 4:0,0.67
+CPS04D,CPS04D,Phospholipids,PC,Oxidized Lipids,16:0 / 4:0,0.67
+CPS05A,CPS05A,Phospholipids,PC,Oxidized Lipids,16:0 / 5:0,0.67
+CPS05C,CPS05C,Phospholipids,PC,Oxidized Lipids,16:0 / 5:0,0.67
+CPS05D,CPS05D,Phospholipids,PC,Oxidized Lipids,16:0 / 5:0,0.67
+CPS09A,CPS09A,Phospholipids,PC,Oxidized Lipids,16:0 / 9:0,0.67
+CPS09C,CPS09C,Phospholipids,PC,Oxidized Lipids,16:0 / 9:0,0.67
+CPS09D,CPS09D,Phospholipids,PC,Oxidized Lipids,16:0 / 9:0,0.67
+CPU08E,CPU08E,Phospholipids,PC,Oxidized Lipids,16:0 / 8:1,0.67
+CPU08F,CPU08F,Phospholipids,PC,Oxidized Lipids,16:0 / 8:1,0.67
+CPU12E,CPU12E,Phospholipids,PC,Oxidized Lipids,16:0 / 12:1,0.67
+CPU12F,CPU12F,Phospholipids,PC,Oxidized Lipids,16:0 / 12:1,0.67
+CQS09C,CQS09C,Phospholipids,PC,Oxidized Lipids,16:0 / 9:0,0.67
+CQS09D,CQS09D,Phospholipids,PC,Oxidized Lipids,16:0 / 9:0,0.67
+CSS04A,CSS04A,Phospholipids,PC,Oxidized Lipids,18:0 / 4:0,0.67
+CSS05A,CSS05A,Phospholipids,PC,Oxidized Lipids,18:0 / 5:0,0.67
+CSU08B,CSU08B,Phospholipids,PC,Oxidized Lipids,18:0 / 8:1,0.67
+CSU08I,CSU08I,Phospholipids,PC,Oxidized Lipids,18:0 / 8:1,0.67
+CSU08J,CSU08J,Phospholipids,PC,Oxidized Lipids,18:0 / 8:1,0.67
+CSU08L,CSU08L,Phospholipids,PC,Oxidized Lipids,18:0 / 8:1,0.67
+CSU12B,CSU12B,Phospholipids,PC,Oxidized Lipids,18:0 / 12:1,0.67
+CSU12I,CSU12I,Phospholipids,PC,Oxidized Lipids,18:0 / 12:1,0.67
+CSU12J,CSU12J,Phospholipids,PC,Oxidized Lipids,18:0 / 12:1,0.67
+CSU12L,CSU12L,Phospholipids,PC,Oxidized Lipids,18:0 / 12:1,0.67
+CSU13A,CSU13A,Phospholipids,PC,Oxidized Lipids,18:0 / 13:2,0.67
+CSU13L,CSU13L,Phospholipids,PC,Oxidized Lipids,18:0 / 13:1,0.67
+CSU18H,CSU18H,Phospholipids,PC,Oxidized Lipids,18:0 / 18:2,0.67
+CSU18P,CSU18P,Phospholipids,PC,Oxidized Lipids,18:0 / 18:2,0.67
+CSU20H,CSU20H,Phospholipids,PC,Oxidized Lipids,18:0 / 20:4,0.67
+CSU20P,CSU20P,Phospholipids,PC,Oxidized Lipids,18:0 / 20:4,0.67
+DAPC,DAPC,Phospholipids,PC,PUFA (polyunsaturated fatty acid) Esterified Lipids,20:4 / 20:4,0.761
+DCPC,DCPC,Phospholipids,PC,PC (phosphatidylcholine) Lipids,11:0 / 11:0,0.641
+DDPC,DDPC,Phospholipids,PC,PC (phosphatidylcholine) Lipids,10:0 / 10:0,0.641
+DEPC,DEPC,Phospholipids,PC,PC (phosphatidylcholine) Lipids,22:1 / 22:1,0.665
+DGPC,DGPC,Phospholipids,PC,PC (phosphatidylcholine) Lipids,20:1 / 20:1,0.667
+DHPCE,DHPCE,Phospholipids,PC,Ether/Plasmalogen Lipids,16:0 / 16:0,0.636
+DLIPC,DLiPC,Phospholipids,PC,PC (phosphatidylcholine) Lipids,18:2 / 18:2,0.652
+DLPC,DLPC,Phospholipids,PC,PC (phosphatidylcholine) Lipids,12:0 / 12:0,0.641
+DMPC,DMPC,Phospholipids,PC,PC (phosphatidylcholine) Lipids,14:0 / 14:0,0.641
+DMPCE,DMPCE,Phospholipids,PC,Ether/Plasmalogen Lipids,14:0 / 14:0,0.66
+DNPC,DNPC,Phospholipids,PC,PC (phosphatidylcholine) Lipids,24:1 / 24:1,0.623
+DOPC,DOPC,Phospholipids,PC,PC (phosphatidylcholine) Lipids,18:1 / 18:1,0.697
+DOPCE,DOPCE,Phospholipids,PC,Ether/Plasmalogen Lipids,18:1 / 18:1,0.718
+DPPC,DPPC,Phospholipids,PC,PC (phosphatidylcholine) Lipids,16:0 / 16:0,0.63
+DSPC,DSPC,Phospholipids,PC,PC (phosphatidylcholine) Lipids,18:0 / 18:0,0.656
+DUPC,DUPC,Phospholipids,PC,PC (phosphatidylcholine) Lipids,18:2 / 18:2,0.7
+DYPC,DYPC,Phospholipids,PC,PC (phosphatidylcholine) Lipids,16:1 / 16:1,0.67
+IPPC,IPPC,Phospholipids,PC,Bacterial Lipids,16:0 / 1ME15:0,0.592
+LLPC,LLPC,Phospholipids,PC,PUFA (polyunsaturated fatty acid) Esterified Lipids,18:2 / 18:3,0.652
+MAIPC,MAIPC,Phospholipids,PC,Bacterial Lipids,14:0 / 1ME14:0,0.61
+OEPC,OEPC,Phospholipids,PC,PC (phosphatidylcholine) Lipids,18:1 / 22:1,0.665
+PAIPC,PAIPC,Phospholipids,PC,Bacterial Lipids,16:0 / 1ME14:0,0.61
+PAPC,PAPC,Phospholipids,PC,PUFA (polyunsaturated fatty acid) Esterified Lipids,16:0 / 20:4,0.711
+PE2PC,PE2PC,Phospholipids,PC,PC,16:0 / 20:2,0.5729931
+PEPC,PEPC,Phospholipids,PC,PC (phosphatidylcholine) Lipids,16:0 / 22:1,0.665
+PHPC,PhPC,Phospholipids,PC,Bacterial Lipids,4ME16:0 / 4ME16:0,0.795
+PILPC,PiLPC,Phospholipids,PC,PC (phosphatidylcholine) Lipids,16:0 / 18:2,0.6
+PLC18,PLC18 (PC),Phospholipids,PC,Ether/Plasmalogen Lipids,18:0 / 18:1,0.59
+PLC20,PLC20 (PC),Phospholipids,PC,Ether/Plasmalogen Lipids,18:0 / 20:4,0.59
+PLC22,PLC22 (PC),Phospholipids,PC,Ether/Plasmalogen Lipids,18:0 / 22:6,0.59
+PLEPC,PLePC,Phospholipids,PC,PUFA (polyunsaturated fatty acid) Esterified Lipids,16:0 / 18:3,0.6
+PLPC,PLPC,Phospholipids,PC,PC (phosphatidylcholine) Lipids,16:0 / 18:2,0.652
+POPC,POPC,Phospholipids,PC,PC (phosphatidylcholine) Lipids,16:0 / 18:1,0.683
+POPCE,POPCE,Phospholipids,PC,Ether/Plasmalogen Lipids,16:0 / 18:1,0.703
+PSPC,PSPC,Phospholipids,PC,PC (phosphatidylcholine) Lipids,16:0 / 18:0,0.683
+SAPC,SAPC,Phospholipids,PC,PUFA (polyunsaturated fatty acid) Esterified Lipids,18:0 / 20:4,0.711
+SDPC,SDPC,Phospholipids,PC,PUFA (polyunsaturated fatty acid) Esterified Lipids,18:0 / 22:6,0.672
+SEPPC,SEpPC,Phospholipids,PC,PUFA (polyunsaturated fatty acid) Esterified Lipids,19:0 / 20:5,0.6
+SLEPC,SLePC,Phospholipids,PC,PUFA (polyunsaturated fatty acid) Esterified Lipids,18:0 / 18:3,0.6
+SLPC,SLPC,Phospholipids,PC,PC (phosphatidylcholine) Lipids,18:0 / 18:2,0.652
+SODPC,SOdPC,Phospholipids,PC,PUFA (polyunsaturated fatty acid) Esterified Lipids,18:0 / 22:5,0.6
+SOPC,SOPC,Phospholipids,PC,PC (phosphatidylcholine) Lipids,18:0 / 18:1,0.662
+TSPC,TSPC,Phospholipids,PC,PUFA (polyunsaturated fatty acid) Esterified Lipids,32:6 / 18:0,0.672
+YOPC,YOPC,Phospholipids,PC,PC (phosphatidylcholine) Lipids,16:1 / 18:1,0.67
+AIPE,AIPE,Phospholipids,PE,Bacterial Lipids,1ME14:0 / 1ME14:0,0.61
+DAPE,DAPE,Phospholipids,PE,PUFA (polyunsaturated fatty acid) Esterified Lipids,20:4 / 20:4,0.7
+DEPE,DEPE,Phospholipids,PE,PE (phosphatidylethanolamine) Lipids,22:1 / 22:1,0.59
+DGPE,DGPE,Phospholipids,PE,PE (phosphatidylethanolamine) Lipids,20:1 / 20:1,0.614
+DLIPE,DLiPE,Phospholipids,PE,PE (phosphatidylethanolamine) Lipids,18:2 / 18:2,0.586
+DLPE,DLPE,Phospholipids,PE,PE (phosphatidylethanolamine) Lipids,12:0 / 12:0,0.608
+DMPE,DMPE,Phospholipids,PE,PE (phosphatidylethanolamine) Lipids,14:0 / 14:0,0.599
+DMPEE,DMPEE,Phospholipids,PE,Ether/Plasmalogen Lipids,14:0 / 14:0,0.617
+DNPE,DNPE,Phospholipids,PE,PE (phosphatidylethanolamine) Lipids,24:1 / 24:1,0.575
+DOPE,DOPE,Phospholipids,PE,PE (phosphatidylethanolamine) Lipids,18:1 / 18:1,0.634
+DOPEE,DOPEE,Phospholipids,PE,Ether/Plasmalogen Lipids,18:1 / 18:1,0.653
+DPPE,DPPE,Phospholipids,PE,PE (phosphatidylethanolamine) Lipids,16:0 / 16:0,0.59
+DPPEE,DPPEE,Phospholipids,PE,Ether/Plasmalogen Lipids,16:0 / 16:0,0.608
+DSPE,DSPE,Phospholipids,PE,PE (phosphatidylethanolamine) Lipids,18:0 / 18:0,0.588
+DUPE,DUPE,Phospholipids,PE,PE,22:6 / 22:6,0.7342817
+DYPE,DYPE,Phospholipids,PE,PE (phosphatidylethanolamine) Lipids,16:1 / 16:1,0.62
+EPS04A,EPS04A,Phospholipids,PE,Oxidized Lipids,16:0 / 4:0,0.67
+EPS04C,EPS04C,Phospholipids,PE,Oxidized Lipids,16:0 / 4:0,0.67
+EPS04D,EPS04D,Phospholipids,PE,Oxidized Lipids,16:0 / 4:0,0.67
+EPS05A,EPS05A,Phospholipids,PE,Oxidized Lipids,16:0 / 5:0,0.67
+EPS05C,EPS05C,Phospholipids,PE,Oxidized Lipids,16:0 / 5:0,0.67
+EPS05D,EPS05D,Phospholipids,PE,Oxidized Lipids,16:0 / 5:0,0.67
+EPS09A,EPS09A,Phospholipids,PE,Oxidized Lipids,16:0 / 9:0,0.67
+EPS09C,EPS09C,Phospholipids,PE,Oxidized Lipids,16:0 / 9:0,0.67
+EPS09D,EPS09D,Phospholipids,PE,Oxidized Lipids,16:0 / 9:0,0.67
+EPU08E,EPU08E,Phospholipids,PE,Oxidized Lipids,16:0 / 8:1,0.67
+EPU08F,EPU08F,Phospholipids,PE,Oxidized Lipids,16:0 / 8:1,0.67
+EPU12E,EPU12E,Phospholipids,PE,Oxidized Lipids,16:0 / 12:1,0.67
+EPU12F,EPU12F,Phospholipids,PE,Oxidized Lipids,16:0 / 12:1,0.67
+EQS09C,EQS09C,Phospholipids,PE,Oxidized Lipids,16:0 / 9:0,0.67
+EQS09D,EQS09D,Phospholipids,PE,Oxidized Lipids,16:0 / 9:0,0.67
+ESS04A,ESS04A,Phospholipids,PE,Oxidized Lipids,18:0 / 4:0,0.67
+ESS05A,ESS05A,Phospholipids,PE,Oxidized Lipids,18:0 / 5:0,0.67
+ESU08B,ESU08B,Phospholipids,PE,Oxidized Lipids,18:0 / 8:1,0.67
+ESU08I,ESU08I,Phospholipids,PE,Oxidized Lipids,18:0 / 8:1,0.67
+ESU08J,ESU08J,Phospholipids,PE,Oxidized Lipids,18:0 / 8:1,0.67
+ESU08L,ESU08L,Phospholipids,PE,Oxidized Lipids,18:0 / 8:1,0.67
+ESU12B,ESU12B,Phospholipids,PE,Oxidized Lipids,18:0 / 12:1,0.67
+ESU12I,ESU12I,Phospholipids,PE,Oxidized Lipids,18:0 / 12:1,0.67
+ESU12J,ESU12J,Phospholipids,PE,Oxidized Lipids,18:0 / 12:1,0.67
+ESU12L,ESU12L,Phospholipids,PE,Oxidized Lipids,18:0 / 12:1,0.67
+ESU13A,ESU13A,Phospholipids,PE,Oxidized Lipids,18:0 / 13:2,0.67
+ESU13L,ESU13L,Phospholipids,PE,Oxidized Lipids,18:0 / 13:1,0.67
+ESU18H,ESU18H,Phospholipids,PE,Oxidized Lipids,18:0 / 18:2,0.67
+ESU18P,ESU18P,Phospholipids,PE,Oxidized Lipids,18:0 / 18:2,0.67
+ESU20H,ESU20H,Phospholipids,PE,Oxidized Lipids,18:0 / 20:4,0.67
+ESU20P,ESU20P,Phospholipids,PE,Oxidized Lipids,18:0 / 20:4,0.67
+LLPE,LLPE,Phospholipids,PE,PUFA (polyunsaturated fatty acid) Esterified Lipids,18:2 / 18:3,0.586
+MAIPE,MAIPE,Phospholipids,PE,Bacterial Lipids,14:0 / 1ME14:0,0.61
+OAPE,OAPE,Phospholipids,PE,PUFA (polyunsaturated fatty acid) Esterified Lipids,18:1 / 20:4,0.67
+OEPE,OEPE,Phospholipids,PE,PE (phosphatidylethanolamine) Lipids,18:1 / 22:1,0.59
+OYPE,OYPE,Phospholipids,PE,PE (phosphatidylethanolamine) Lipids,18:1 / 16:1,0.617
+PAIPE,PAIPE,Phospholipids,PE,Bacterial Lipids,16:0 / 1ME14:0,0.61
+PAPE,PAPE,Phospholipids,PE,PUFA (polyunsaturated fatty acid) Esterified Lipids,16:0 / 20:4,0.6
+PDPE,PDPE,Phospholipids,PE,PE,16:0 / 22:6,0.57029
+PEPE,PEPE,Phospholipids,PE,PE (phosphatidylethanolamine) Lipids,16:0 / 22:1,0.59
+PLA18,PLA18 (PE),Phospholipids,PE,Ether/Plasmalogen Lipids,18:0 / 18:1,0.59
+PLA20,PLA20 (PE),Phospholipids,PE,Ether/Plasmalogen Lipids,18:0 / 20:4,0.59
+PLEPE,PLePE,Phospholipids,PE,PUFA (polyunsaturated fatty acid) Esterified Lipids,16:0 / 18:3,0.6
+PLPE,PLPE,Phospholipids,PE,PE (phosphatidylethanolamine) Lipids,16:0 / 18:2,0.604
+PLQS,PLQS,Phospholipids,PE,PE,P-18:0 / 22:4,0.52475
+PMPE,PMPE,Phospholipids,PE,Bacterial Lipids,16:0 / 16:0,0.605
+POPE,POPE,Phospholipids,PE,PE (phosphatidylethanolamine) Lipids,16:0 / 18:1,0.588
+POPEE,POPEE,Phospholipids,PE,Ether/Plasmalogen Lipids,16:0 / 18:1,0.606
+PPPE,PPPE,Phospholipids,PE,Bacterial Lipids,16:0 / 16:1,0.63
+PQPE,PQPE,Phospholipids,PE,PE,16:0 / 20:3,0.5653316
+PSPE,PSPE,Phospholipids,PE,PE (phosphatidylethanolamine) Lipids,16:0 / 18:0,0.6
+PVPE,PVPE,Phospholipids,PE,Bacterial Lipids,16:0 / 18:1,0.63
+PYPE,PYPE,Phospholipids,PE,PE (phosphatidylethanolamine) Lipids,16:0 / 16:1,0.588
+QMPE,QMPE,Phospholipids,PE,Bacterial Lipids,15:0 / 16:0,0.622
+SAPE,SAPE,Phospholipids,PE,PUFA (polyunsaturated fatty acid) Esterified Lipids,18:0 / 20:4,0.647
+SDPE,SDPE,Phospholipids,PE,PUFA (polyunsaturated fatty acid) Esterified Lipids,18:0 / 22:6,0.633
+SLPE,SLPE,Phospholipids,PE,PE (phosphatidylethanolamine) Lipids,18:0 / 18:2,0.586
+SOPE,SOPE,Phospholipids,PE,PE (phosphatidylethanolamine) Lipids,18:0 / 18:1,0.569
+YOPE,YOPE,Phospholipids,PE,PE (phosphatidylethanolamine) Lipids,16:1 / 18:1,0.62
+AIPG,AIPG,Phospholipids,PG,Bacterial Lipids,1ME14:0 / 1ME14:0,0.61
+DAPG,DAPG,Phospholipids,PG,PUFA (polyunsaturated fatty acid) Esterified Lipids,20:4 / 20:4,0.799
+DEPG,DEPG,Phospholipids,PG,PG (phosphatidylglycerol) Lipids,22:1 / 22:1,0.674
+DGPG,DGPG,Phospholipids,PG,PG (phosphatidylglycerol) Lipids,20:1 / 20:1,0.674
+DLPG,DLPG,Phospholipids,PG,PG (phosphatidylglycerol) Lipids,12:0 / 12:0,0.572
+DMPG,DMPG,Phospholipids,PG,PG (phosphatidylglycerol) Lipids,14:0 / 14:0,0.606
+DNPG,DNPG,Phospholipids,PG,PG (phosphatidylglycerol) Lipids,24:1 / 24:1,0.674
+DOPG,DOPG,Phospholipids,PG,PG (phosphatidylglycerol) Lipids,18:1 / 18:1,0.674
+DPPG,DPPG,Phospholipids,PG,PG (phosphatidylglycerol) Lipids,16:0 / 16:0,0.63
+DSPG,DSPG,Phospholipids,PG,PG (phosphatidylglycerol) Lipids,18:0 / 18:0,0.63
+DYPG,DYPG,Phospholipids,PG,PG (phosphatidylglycerol) Lipids,16:1 / 16:1,0.674
+LLPG,LLPG,Phospholipids,PG,PUFA (polyunsaturated fatty acid) Esterified Lipids,18:2 / 18:3,0.6
+LYPG,LYPG,Phospholipids,PG,PUFA (polyunsaturated fatty acid) Esterified Lipids,18:3 /16:1,0.6
+MAIPG,MAIPG,Phospholipids,PG,Bacterial Lipids,14:0 / 1ME14:0,0.61
+OPPG,OPPG,Phospholipids,PG,PG (phosphatidylglycerol) Lipids,18:1 / 16:0,0.6
+PAIPG,PAIPG,Phospholipids,PG,Bacterial Lipids,16:0 / 1ME14:0,0.61
+PAPG,PAPG,Phospholipids,PG,PUFA (polyunsaturated fatty acid) Esterified Lipids,16:0 / 20:4,0.6
+PLEPG,PLePG,Phospholipids,PG,PUFA (polyunsaturated fatty acid) Esterified Lipids,16:0 / 18:3,0.6
+PLPG,PLPG,Phospholipids,PG,PG (phosphatidylglycerol) Lipids,16:0 / 18:2,0.674
+PMPG,PMPG,Phospholipids,PG,Bacterial Lipids,16:0 / 16:0,0.702
+POPG,POPG,Phospholipids,PG,PG (phosphatidylglycerol) Lipids,16:0 / 18:1,0.62
+PSPG,PSPG,Phospholipids,PG,PG (phosphatidylglycerol) Lipids,16:0 / 18:0,0.6
+PVPG,PVPG,Phospholipids,PG,Bacterial Lipids,16:0 / 18:1,0.62
+PYPG,PYPG,Phospholipids,PG,PG (phosphatidylglycerol) Lipids,16:0 / 16:1,0.685
+SAPG,SAPG,Phospholipids,PG,PUFA (polyunsaturated fatty acid) Esterified Lipids,18:0 / 20:4,0.754
+SDPG,SDPG,Phospholipids,PG,PUFA (polyunsaturated fatty acid) Esterified Lipids,18:0 / 22:6,0.674
+SLPG,SLPG,Phospholipids,PG,PG (phosphatidylglycerol) Lipids,18:0 / 18:2,0.674
+SOPG,SOPG,Phospholipids,PG,PG (phosphatidylglycerol) Lipids,18:0 / 18:1,0.674
+YLIPG,YLiPG,Phospholipids,PG,PUFA (polyunsaturated fatty acid) Esterified Lipids,16:1 / 18:3,0.93
+YPPG,YPPG,Phospholipids,PG,PG (phosphatidylglycerol) Lipids,16:1 / 16:0,0.93
+DMPI,DMPI,Phospholipids,PI,PI (phosphatidylinositol) Lipids,14:0 / 14:0,0.674
+DMPI13,DMPI13,Phospholipids,PI,PI (phosphatidylinositol) Lipids,14:0 / 14:0,0.674
+DMPI14,DMPI14,Phospholipids,PI,PI (phosphatidylinositol) Lipids,14:0 / 14:0,0.674
+DMPI15,DMPI15,Phospholipids,PI,PI (phosphatidylinositol) Lipids,14:0 / 14:0,0.674
+DMPI24,DMPI24,Phospholipids,PI,PI (phosphatidylinositol) Lipids,14:0 / 14:0,0.674
+DMPI25,DMPI25,Phospholipids,PI,PI (phosphatidylinositol) Lipids,14:0 / 14:0,0.674
+DMPI33,DMPI33,Phospholipids,PI,PI (phosphatidylinositol) Lipids,14:0 / 14:0,0.674
+DMPI34,DMPI34,Phospholipids,PI,PI (phosphatidylinositol) Lipids,14:0 / 14:0,0.674
+DMPI35,DMPI35,Phospholipids,PI,PI (phosphatidylinositol) Lipids,14:0 / 14:0,0.674
+DPPI,DPPI,Phospholipids,PI,PI (phosphatidylinositol) Lipids,16:0 / 16:0,0.6
+LINPI,LiNPI,Phospholipids,PI,PI (phosphatidylinositol) Lipids,18:2 / 18:3,0.674
+PLPI,PLPI,Phospholipids,PI,PI (phosphatidylinositol) Lipids,16:0 / 18:2,0.674
+PLPI13,PLPI13,Phospholipids,PI,PI (phosphatidylinositol) Lipids,16:0 / 18:2,0.674
+PLPI14,PLPI14,Phospholipids,PI,PI (phosphatidylinositol) Lipids,16:0 / 18:2,0.674
+PLPI15,PLPI15,Phospholipids,PI,PI (phosphatidylinositol) Lipids,16:0 / 18:2,0.674
+PLPI24,PLPI24,Phospholipids,PI,PI (phosphatidylinositol) Lipids,16:0 / 18:2,0.674
+PLPI25,PLPI25,Phospholipids,PI,PI (phosphatidylinositol) Lipids,16:0 / 18:2,0.674
+PLPI33,PLPI33,Phospholipids,PI,PI (phosphatidylinositol) Lipids,16:0 / 18:2,0.674
+PLPI34,PLPI34,Phospholipids,PI,PI (phosphatidylinositol) Lipids,16:0 / 18:2,0.674
+PLPI35,PLPI35,Phospholipids,PI,PI (phosphatidylinositol) Lipids,16:0 / 18:2,0.674
+PNPI,PNPI,Phospholipids,PI,PI (phosphatidylinositol) Lipids,16:0 / 18:3,0.674
+PNPI13,PNPI13,Phospholipids,PI,PI (phosphatidylinositol) Lipids,16:0 / 18:3,0.674
+PNPI14,PNPI14,Phospholipids,PI,PI (phosphatidylinositol) Lipids,16:0 / 18:3,0.674
+PNPI15,PNPI15,Phospholipids,PI,PI (phosphatidylinositol) Lipids,16:0 / 18:3,0.674
+PNPI24,PNPI24,Phospholipids,PI,PI (phosphatidylinositol) Lipids,16:0 / 18:3,0.674
+PNPI25,PNPI25,Phospholipids,PI,PI (phosphatidylinositol) Lipids,16:0 / 18:3,0.674
+PNPI33,PNPI33,Phospholipids,PI,PI (phosphatidylinositol) Lipids,16:0 / 18:3,0.674
+PNPI34,PNPI34,Phospholipids,PI,PI (phosphatidylinositol) Lipids,16:0 / 18:3,0.674
+PNPI35,PNPI35,Phospholipids,PI,PI (phosphatidylinositol) Lipids,16:0 / 18:3,0.674
+POPI,POPI,Phospholipids,PI,PI (phosphatidylinositol) Lipids,16:0 / 18:1,0.674
+POPI13,POPI13,Phospholipids,PI,PI (phosphatidylinositol) Lipids,16:0 / 18:1,0.674
+POPI14,POPI14,Phospholipids,PI,PI (phosphatidylinositol) Lipids,16:0 / 18:1,0.674
+POPI15,POPI15,Phospholipids,PI,PI (phosphatidylinositol) Lipids,16:0 / 18:1,0.674
+POPI24,POPI24,Phospholipids,PI,PI (phosphatidylinositol) Lipids,16:0 / 18:1,0.674
+POPI25,POPI25,Phospholipids,PI,PI (phosphatidylinositol) Lipids,16:0 / 18:1,0.674
+POPI2C,POPI2C,Phospholipids,PI,PI (phosphatidylinositol) Lipids,16:0 / 18:1,0.674
+POPI33,POPI33,Phospholipids,PI,PI (phosphatidylinositol) Lipids,16:0 / 18:1,0.674
+POPI34,POPI34,Phospholipids,PI,PI (phosphatidylinositol) Lipids,16:0 / 18:1,0.674
+POPI35,POPI35,Phospholipids,PI,PI (phosphatidylinositol) Lipids,16:0 / 18:1,0.674
+PSPI,PSPI,Phospholipids,PI,PI (phosphatidylinositol) Lipids,16:0 / 18:0,0.6
+PYPI,PYPI,Phospholipids,PI,PI (phosphatidylinositol) Lipids,16:0 / 16:1,0.674
+SAPI,SAPI,Phospholipids,PI,PI (phosphatidylinositol) Lipids,18:0 / 20:4,0.674
+SAPI13,SAPI13,Phospholipids,PI,PI (phosphatidylinositol) Lipids,18:0 / 20:4,0.674
+SAPI14,SAPI14,Phospholipids,PI,PI (phosphatidylinositol) Lipids,18:0 / 20:4,0.674
+SAPI15,SAPI15,Phospholipids,PI,PI (phosphatidylinositol) Lipids,18:0 / 20:4,0.674
+SAPI24,SAPI24,Phospholipids,PI,PI (phosphatidylinositol) Lipids,18:0 / 20:4,0.674
+SAPI25,SAPI25,Phospholipids,PI,PI (phosphatidylinositol) Lipids,18:0 / 20:4,0.674
+SAPI33,SAPI33,Phospholipids,PI,PI (phosphatidylinositol) Lipids,18:0 / 20:4,0.674
+SAPI34,SAPI34,Phospholipids,PI,PI (phosphatidylinositol) Lipids,18:0 / 20:4,0.674
+SAPI35,SAPI35,Phospholipids,PI,PI (phosphatidylinositol) Lipids,18:0 / 20:4,0.674
+SDPI,SDPI,Phospholipids,PI,PI (phosphatidylinositol) Lipids,18:0 / 22:6,0.674
+SLPI,SLPI,Phospholipids,PI,PI (phosphatidylinositol) Lipids,18:0 / 18:2,0.6
+DOPP1,DOPP1,Phospholipids,PP,PP (pyrophosphate) Lipids,18:1 / 18:1,0.674
+DOPP2,DOPP2,Phospholipids,PP,PP (pyrophosphate) Lipids,18:1 / 18:1,0.674
+DOPP3,DOPP3,Phospholipids,PP,PP (pyrophosphate) Lipids,18:1 / 18:1,0.674
+POPP1,POPP1,Phospholipids,PP,PP (pyrophosphate) Lipids,16:0 / 18:1,0.62
+POPP2,POPP2,Phospholipids,PP,PP (pyrophosphate) Lipids,16:0 / 18:1,0.62
+POPP3,POPP3,Phospholipids,PP,PP (pyrophosphate) Lipids,16:0 / 18:1,0.62
+DAPS,DAPS,Phospholipids,PS,PUFA (polyunsaturated fatty acid) Esterified Lipids,20:4 / 20:4,0.717
+DEPS,DEPS,Phospholipids,PS,PS (phosphatidylserine) Lipids,22:1 / 22:1,0.674
+DGPS,DGPS,Phospholipids,PS,PS (phosphatidylserine) Lipids,20:1 / 20:1,0.651
+DLPS,DLPS,Phospholipids,PS,PS (phosphatidylserine) Lipids,12:0 / 12:0,0.581
+DMPS,DMPS,Phospholipids,PS,PS (phosphatidylserine) Lipids,14:0 / 14:0,0.581
+DNPS,DNPS,Phospholipids,PS,PS (phosphatidylserine) Lipids,24:1 / 24:1,0.674
+DOPS,DOPS,Phospholipids,PS,PS (phosphatidylserine) Lipids,18:1 / 18:1,0.716
+DPPS,DPPS,Phospholipids,PS,PS (phosphatidylserine) Lipids,16:0 / 16:0,0.608
+DSPS,DSPS,Phospholipids,PS,PS (phosphatidylserine) Lipids,18:0 / 18:0,0.6
+DUPS,DUPS,Phospholipids,PS,PS,22:6 / 22:6,0.7517094
+DYPS,DYPS,Phospholipids,PS,PS (phosphatidylserine) Lipids,16:1 / 16:1,0.674
+LLPS,LLPS,Phospholipids,PS,PUFA (polyunsaturated fatty acid) Esterified Lipids,18:2 / 18:3,0.607
+OEPS,OEPS,Phospholipids,PS,PS (phosphatidylserine) Lipids,18:1 / 22:1,0.674
+OLPS,OLPS,Phospholipids,PS,PS (phosphatidylserine) Lipids,18:1 / 18:2,0.599
+PAPS,PAPS,Phospholipids,PS,PUFA (polyunsaturated fatty acid) Esterified Lipids,16:0 / 20:4,0.6
+PEPS,PEPS,Phospholipids,PS,PS (phosphatidylserine) Lipids,16:0 / 22:1,0.674
+PLEPS,PLePS,Phospholipids,PS,PUFA (polyunsaturated fatty acid) Esterified Lipids,16:0 / 18:3,0.6
+PLPS,PLPS,Phospholipids,PS,PS (phosphatidylserine) Lipids,16:0 / 18:2,0.617
+POPS,POPS,Phospholipids,PS,PS (phosphatidylserine) Lipids,16:0 / 18:1,0.604
+PQPS,PQPS,Phospholipids,PS,PS,16:0 / 20:3,0.6117408
+PSPS,PSPS,Phospholipids,PS,PS (phosphatidylserine) Lipids,16:0 / 18:0,0.6
+SAPS,SAPS,Phospholipids,PS,PUFA (polyunsaturated fatty acid) Esterified Lipids,18:0 / 20:4,0.659
+SDPS,SDPS,Phospholipids,PS,PUFA (polyunsaturated fatty acid) Esterified Lipids,18:0 / 22:6,0.653
+SLPS,SLPS,Phospholipids,PS,PS (phosphatidylserine) Lipids,18:0 / 18:2,0.607
+SOPS,SOPS,Phospholipids,PS,PS (phosphatidylserine) Lipids,18:0 / 18:1,0.599
+YOPS,YOPS,Phospholipids,PS,PS (phosphatidylserine) Lipids,16:1 / 18:1,0.65
+BMGP,BMGP,Phospholipids,Other,Endosomal Lipids,18:1 / 18:1,0.65
+DPPGK,DPPGK,Phospholipids,Other,Bacterial Lipids,16:0 / 16:0,0.63
+ARCL2,ARCL2,Archaeal lipids,Phospholipids,Ubiquinone/Ubiquinol & Archaeal Lipids,"20:0,20:0 / 16:0,16:0",1.5
+PEAR,PEAR,Archaeal lipids,Phospholipids,Ubiquinone/Ubiquinol & Archaeal Lipids,4ME16:0 / 4ME16:0,0.64
+PGAR,PGAR,Archaeal lipids,Phospholipids,Ubiquinone/Ubiquinol & Archaeal Lipids,4ME16:0 / 4ME16:0,0.75
+PGMAR,PGMAR,Archaeal lipids,Phospholipids,Ubiquinone/Ubiquinol & Archaeal Lipids,4ME16:0 / 4ME16:0,0.75
+AROL,AROL,Archaeal lipids,Other,Ubiquinone/Ubiquinol & Archaeal Lipids,4ME16:0 / 4ME16:0,0.64
+DLDAP,DLDAP,Cationic and ionizable lipids,DAP,TAP (trimethylammonium propane) & DAP/DMA (dimethylamino) Lipids,18:2 / 18:2,0.6
+DLDAPH,DLDAPH,Cationic and ionizable lipids,DAP,TAP (trimethylammonium propane) & DAP/DMA (dimethylamino) Lipids,18:2 / 18:2,0.6
+DMDAP,DMDAP,Cationic and ionizable lipids,DAP,TAP (trimethylammonium propane) & DAP/DMA (dimethylamino) Lipids,14:0 / 14:0,0.6
+DMDAPH,DMDAPH,Cationic and ionizable lipids,DAP,TAP (trimethylammonium propane) & DAP/DMA (dimethylamino) Lipids,14:0 / 14:0,0.6
+DODAP,DODAP,Cationic and ionizable lipids,DAP,TAP (trimethylammonium propane) & DAP/DMA (dimethylamino) Lipids,18:1 / 18:1,0.6
+DODAPH,DODAPH,Cationic and ionizable lipids,DAP,TAP (trimethylammonium propane) & DAP/DMA (dimethylamino) Lipids,18:1 / 18:1,0.6
+DPDAP,DPDAP,Cationic and ionizable lipids,DAP,TAP (trimethylammonium propane) & DAP/DMA (dimethylamino) Lipids,16:0 / 16:0,0.6
+DPDAPH,DPDAPH,Cationic and ionizable lipids,DAP,TAP (trimethylammonium propane) & DAP/DMA (dimethylamino) Lipids,16:0 / 16:0,0.6
+DSDAP,DSDAP,Cationic and ionizable lipids,DAP,TAP (trimethylammonium propane) & DAP/DMA (dimethylamino) Lipids,18:0 / 18:0,0.6
+DSDAPH,DSDAPH,Cationic and ionizable lipids,DAP,TAP (trimethylammonium propane) & DAP/DMA (dimethylamino) Lipids,18:0 / 18:0,0.6
+DLDMA,DLDMA,Cationic and ionizable lipids,DMA,TAP (trimethylammonium propane) & DAP/DMA (dimethylamino) Lipids,18:2 / 18:2,0.6
+DLDMAH,DLDMAH,Cationic and ionizable lipids,DMA,TAP (trimethylammonium propane) & DAP/DMA (dimethylamino) Lipids,18:2 / 18:2,0.6
+DMDMA,DMDMA,Cationic and ionizable lipids,DMA,TAP (trimethylammonium propane) & DAP/DMA (dimethylamino) Lipids,14:0 / 14:0,0.6
+DMDMAH,DMDMAH,Cationic and ionizable lipids,DMA,TAP (trimethylammonium propane) & DAP/DMA (dimethylamino) Lipids,14:0 / 14:0,0.6
+DODMA,DODMA,Cationic and ionizable lipids,DMA,TAP (trimethylammonium propane) & DAP/DMA (dimethylamino) Lipids,18:1 / 18:1,0.6
+DODMAH,DODMAH,Cationic and ionizable lipids,DMA,TAP (trimethylammonium propane) & DAP/DMA (dimethylamino) Lipids,18:1 / 18:1,0.6
+DPDMA,DPDMA,Cationic and ionizable lipids,DMA,TAP (trimethylammonium propane) & DAP/DMA (dimethylamino) Lipids,16:0 / 16:0,0.6
+DPDMAH,DPDMAH,Cationic and ionizable lipids,DMA,TAP (trimethylammonium propane) & DAP/DMA (dimethylamino) Lipids,16:0 / 16:0,0.6
+DSDMA,DSDMA,Cationic and ionizable lipids,DMA,TAP (trimethylammonium propane) & DAP/DMA (dimethylamino) Lipids,18:0 / 18:0,0.6
+DSDMAH,DSDMAH,Cationic and ionizable lipids,DMA,TAP (trimethylammonium propane) & DAP/DMA (dimethylamino) Lipids,18:0 / 18:0,0.6
+DLKC1,DLKC1,Cationic and ionizable lipids,KC1,TAP (trimethylammonium propane) & DAP/DMA (dimethylamino) Lipids,18:2 / 18:2,0.6
+DLKC1H,DLKC1H,Cationic and ionizable lipids,KC1,TAP (trimethylammonium propane) & DAP/DMA (dimethylamino) Lipids,18:2 / 18:2,0.6
+DMKC1,DMKC1,Cationic and ionizable lipids,KC1,TAP (trimethylammonium propane) & DAP/DMA (dimethylamino) Lipids,14:0 / 14:0,0.6
+DMKC1H,DMKC1H,Cationic and ionizable lipids,KC1,TAP (trimethylammonium propane) & DAP/DMA (dimethylamino) Lipids,14:0 / 14:0,0.6
+DOKC1,DOKC1,Cationic and ionizable lipids,KC1,TAP (trimethylammonium propane) & DAP/DMA (dimethylamino) Lipids,18:1 / 18:1,0.6
+DOKC1H,DOKC1H,Cationic and ionizable lipids,KC1,TAP (trimethylammonium propane) & DAP/DMA (dimethylamino) Lipids,18:1 / 18:1,0.6
+DPKC1,DPKC1,Cationic and ionizable lipids,KC1,TAP (trimethylammonium propane) & DAP/DMA (dimethylamino) Lipids,16:0 / 16:0,0.6
+DPKC1H,DPKC1H,Cationic and ionizable lipids,KC1,TAP (trimethylammonium propane) & DAP/DMA (dimethylamino) Lipids,16:0 / 16:0,0.6
+DSKC1,DSKC1,Cationic and ionizable lipids,KC1,TAP (trimethylammonium propane) & DAP/DMA (dimethylamino) Lipids,18:0 / 18:0,0.6
+DSKC1H,DSKC1H,Cationic and ionizable lipids,KC1,TAP (trimethylammonium propane) & DAP/DMA (dimethylamino) Lipids,18:0 / 18:0,0.6
+DLKC2,DLKC2,Cationic and ionizable lipids,KC2,TAP (trimethylammonium propane) & DAP/DMA (dimethylamino) Lipids,18:2 / 18:2,0.6
+DLKC2H,DLKC2H,Cationic and ionizable lipids,KC2,TAP (trimethylammonium propane) & DAP/DMA (dimethylamino) Lipids,18:2 / 18:2,0.6
+DMKC2,DMKC2,Cationic and ionizable lipids,KC2,TAP (trimethylammonium propane) & DAP/DMA (dimethylamino) Lipids,14:0 / 14:0,0.6
+DMKC2H,DMKC2H,Cationic and ionizable lipids,KC2,TAP (trimethylammonium propane) & DAP/DMA (dimethylamino) Lipids,14:0 / 14:0,0.6
+DOKC2,DOKC2,Cationic and ionizable lipids,KC2,TAP (trimethylammonium propane) & DAP/DMA (dimethylamino) Lipids,18:1 / 18:1,0.6
+DOKC2H,DOKC2H,Cationic and ionizable lipids,KC2,TAP (trimethylammonium propane) & DAP/DMA (dimethylamino) Lipids,18:1 / 18:1,0.6
+DPKC2,DPKC2,Cationic and ionizable lipids,KC2,TAP (trimethylammonium propane) & DAP/DMA (dimethylamino) Lipids,16:0 / 16:0,0.6
+DPKC2H,DPKC2H,Cationic and ionizable lipids,KC2,TAP (trimethylammonium propane) & DAP/DMA (dimethylamino) Lipids,16:0 / 16:0,0.6
+DSKC2,DSKC2,Cationic and ionizable lipids,KC2,TAP (trimethylammonium propane) & DAP/DMA (dimethylamino) Lipids,18:0 / 18:0,0.6
+DSKC2H,DSKC2H,Cationic and ionizable lipids,KC2,TAP (trimethylammonium propane) & DAP/DMA (dimethylamino) Lipids,18:0 / 18:0,0.6
+DLMC3,DLMC3,Cationic and ionizable lipids,MC3,TAP (trimethylammonium propane) & DAP/DMA (dimethylamino) Lipids,18:2 / 18:2,0.6
+DLMC3H,DLMC3H,Cationic and ionizable lipids,MC3,TAP (trimethylammonium propane) & DAP/DMA (dimethylamino) Lipids,18:2 / 18:2,0.6
+DMMC3,DMMC3,Cationic and ionizable lipids,MC3,TAP (trimethylammonium propane) & DAP/DMA (dimethylamino) Lipids,14:0 / 14:0,0.6
+DMMC3H,DMMC3H,Cationic and ionizable lipids,MC3,TAP (trimethylammonium propane) & DAP/DMA (dimethylamino) Lipids,14:0 / 14:0,0.6
+DOMC3,DOMC3,Cationic and ionizable lipids,MC3,TAP (trimethylammonium propane) & DAP/DMA (dimethylamino) Lipids,18:1 / 18:1,0.6
+DOMC3H,DOMC3H,Cationic and ionizable lipids,MC3,TAP (trimethylammonium propane) & DAP/DMA (dimethylamino) Lipids,18:1 / 18:1,0.6
+DPMC3,DPMC3,Cationic and ionizable lipids,MC3,TAP (trimethylammonium propane) & DAP/DMA (dimethylamino) Lipids,16:0 / 16:0,0.6
+DPMC3H,DPMC3H,Cationic and ionizable lipids,MC3,TAP (trimethylammonium propane) & DAP/DMA (dimethylamino) Lipids,16:0 / 16:0,0.6
+DSMC3,DSMC3,Cationic and ionizable lipids,MC3,TAP (trimethylammonium propane) & DAP/DMA (dimethylamino) Lipids,18:0 / 18:0,0.6
+DSMC3H,DSMC3H,Cationic and ionizable lipids,MC3,TAP (trimethylammonium propane) & DAP/DMA (dimethylamino) Lipids,18:0 / 18:0,0.6
+DLTAP,DLTAP,Cationic and ionizable lipids,TAP,TAP (trimethylammonium propane) & DAP/DMA (dimethylamino) Lipids,18:2 / 18:2,0.6
+DMTAP,DMTAP,Cationic and ionizable lipids,TAP,TAP (trimethylammonium propane) & DAP/DMA (dimethylamino) Lipids,14:0 / 14:0,0.6
+DOTAP,DOTAP,Cationic and ionizable lipids,TAP,TAP (trimethylammonium propane) & DAP/DMA (dimethylamino) Lipids,18:1 / 18:1,0.6
+DPTAP,DPTAP,Cationic and ionizable lipids,TAP,TAP (trimethylammonium propane) & DAP/DMA (dimethylamino) Lipids,16:0 / 16:0,0.6
+DSTAP,DSTAP,Cationic and ionizable lipids,TAP,TAP (trimethylammonium propane) & DAP/DMA (dimethylamino) Lipids,18:0 / 18:0,0.6
+DHEG,DHEG,Detergents,Acyclic Glucosides,Detergents / Acyclic Glucosides,,0.3
+DMG,DMG,Detergents,Acyclic Glucosides,Detergents / Acyclic Glucosides,,0.3
+NHEG,NHEG,Detergents,Acyclic Glucosides,Detergents / Acyclic Glucosides,,0.3
+NMG,NMG,Detergents,Acyclic Glucosides,Detergents / Acyclic Glucosides,,0.3
+C10EG5,C10EG5,Detergents,Alkyl PEG,Detergents / Alkyl PEG,,0.3
+C10EG6,C10EG6,Detergents,Alkyl PEG,Detergents / Alkyl PEG,,0.3
+C10EG9,C10EG9,Detergents,Alkyl PEG,Detergents / Alkyl PEG,,0.3
+C12DEG,C12DEG,Detergents,Alkyl PEG,Detergents / Alkyl PEG,,0.3
+C12EG7,C12EG7,Detergents,Alkyl PEG,Detergents / Alkyl PEG,,0.3
+C12EG8,C12EG8,Detergents,Alkyl PEG,Detergents / Alkyl PEG,,0.3
+C12EG9,C12EG9,Detergents,Alkyl PEG,Detergents / Alkyl PEG,,0.3
+C13EG8,C13EG8,Detergents,Alkyl PEG,Detergents / Alkyl PEG,,0.3
+C6EG3,C6EG3,Detergents,Alkyl PEG,Detergents / Alkyl PEG,,0.3
+C6EG4,C6EG4,Detergents,Alkyl PEG,Detergents / Alkyl PEG,,0.3
+C6EG5,C6EG5,Detergents,Alkyl PEG,Detergents / Alkyl PEG,,0.3
+C7EG4,C7EG4,Detergents,Alkyl PEG,Detergents / Alkyl PEG,,0.3
+C7EG5,C7EG5,Detergents,Alkyl PEG,Detergents / Alkyl PEG,,0.3
+C8EG4,C8EG4,Detergents,Alkyl PEG,Detergents / Alkyl PEG,,0.3
+C8EG5,C8EG5,Detergents,Alkyl PEG,Detergents / Alkyl PEG,,0.3
+C8EG6,C8EG6,Detergents,Alkyl PEG,Detergents / Alkyl PEG,,0.3
+NIDP40,NIDP40,Detergents,Alkyl PEG,Detergents / Alkyl PEG,,0.3
+TX100,TX100,Detergents,Alkyl PEG,Detergents / Alkyl PEG,,0.3
+TX114,TX114,Detergents,Alkyl PEG,Detergents / Alkyl PEG,,0.3
+DDAOP,DDAOP,Detergents,Amine Hydroxyls,Detergents / Amine Hydroxyls,,0.3
+LAPAOP,LAPAOP,Detergents,Amine Hydroxyls,Detergents / Amine Hydroxyls,,0.3
+LDAOP,LDAOP,Detergents,Amine Hydroxyls,Detergents / Amine Hydroxyls,,0.3
+TRPAOP,TRPAOP,Detergents,Amine Hydroxyls,Detergents / Amine Hydroxyls,,0.6
+UDAOP,UDAOP,Detergents,Amine Hydroxyls,Detergents / Amine Hydroxyls,,0.3
+DDAO,DDAO,Detergents,Amine Oxides,Detergents / Amine Oxides,,0.3
+LAPAO,LAPAO,Detergents,Amine Oxides,Detergents / Amine Oxides,,0.3
+LDAO,LDAO,Detergents,Amine Oxides,Detergents / Amine Oxides,,0.3
+TRIPAO,TRIPAO,Detergents,Amine Oxides,Detergents / Amine Oxides,,0.6
+UDAO,UDAO,Detergents,Amine Oxides,Detergents / Amine Oxides,,0.3
+CHAPS,CHAPS,Detergents,Ammonio Propanesulfonates,Detergents / Ammonio Propanesulfonates,,0.3
+CHAPSO,CHAPSO,Detergents,Ammonio Propanesulfonates,Detergents / Ammonio Propanesulfonates,,0.3
+CTB10,CTB10,Detergents,Cetrimonium Bromide,Detergents / Cetrimonium Bromide,,0.3
+CTB11,CTB11,Detergents,Cetrimonium Bromide,Detergents / Cetrimonium Bromide,,0.3
+CTB12,CTB12,Detergents,Cetrimonium Bromide,Detergents / Cetrimonium Bromide,,0.3
+CTB13,CTB13,Detergents,Cetrimonium Bromide,Detergents / Cetrimonium Bromide,,0.3
+CTB14,CTB14,Detergents,Cetrimonium Bromide,Detergents / Cetrimonium Bromide,,0.3
+CTB15,CTB15,Detergents,Cetrimonium Bromide,Detergents / Cetrimonium Bromide,,0.3
+CTB16,CTB16,Detergents,Cetrimonium Bromide,Detergents / Cetrimonium Bromide,,0.3
+ACY3G,ACY3G,Detergents,Glucosides,Detergents / Glucosides,,0.3
+ADDG,ADDG,Detergents,Glucosides,Detergents / Glucosides,,0.3
+ADG,ADG,Detergents,Glucosides,Detergents / Glucosides,,0.3
+AMHCG,AMHCG,Detergents,Glucosides,Detergents / Glucosides,,0.3
+ANG,ANG,Detergents,Glucosides,Detergents / Glucosides,,0.3
+AOG,AOG,Detergents,Glucosides,Detergents / Glucosides,,0.3
+BCY3G,BCY3G,Detergents,Glucosides,Detergents / Glucosides,,0.3
+BDDG,BDDG,Detergents,Glucosides,Detergents / Glucosides,,0.3
+BDG,BDG,Detergents,Glucosides,Detergents / Glucosides,,0.3
+BMHCG,BMHCG,Detergents,Glucosides,Detergents / Glucosides,,0.3
+BNG,BNG,Detergents,Glucosides,Detergents / Glucosides,,0.3
+BOG,BOG,Detergents,Glucosides,Detergents / Glucosides,,0.3
+GMS1,GMS1,Detergents,Glycerol,Detergents / Glycerol,,0.3
+GMS2,GMS2,Detergents,Glycerol,Detergents / Glycerol,,0.3
+MLN1,MLN1,Detergents,Glycerol,Detergents / Glycerol,,0.3
+MLN2,MLN2,Detergents,Glycerol,Detergents / Glycerol,,0.3
+EGTM10,EGTM10,Detergents,GTM & TZM,Detergents / GTM & TZM,,0.9
+EGTM11,EGTM11,Detergents,GTM & TZM,Detergents / GTM & TZM,,0.9
+MGTM10,MGTM10,Detergents,GTM & TZM,Detergents / GTM & TZM,,0.9
+MGTM11,MGTM11,Detergents,GTM & TZM,Detergents / GTM & TZM,,0.9
+TZME10,TZME10,Detergents,GTM & TZM,Detergents / GTM & TZM,,1.2
+TZME9,TZME9,Detergents,GTM & TZM,Detergents / GTM & TZM,,1.2
+TZMH10,TZMH10,Detergents,GTM & TZM,Detergents / GTM & TZM,,1.2
+TZMH9,TZMH9,Detergents,GTM & TZM,Detergents / GTM & TZM,,1.2
+A2UDM,A2UDM,Detergents,Maltosides,Detergents / Maltosides,,0.3
+ACY3M,ACY3M,Detergents,Maltosides,Detergents / Maltosides,,0.3
+ACY4M,ACY4M,Detergents,Maltosides,Detergents / Maltosides,,0.3
+ACY5M,ACY5M,Detergents,Maltosides,Detergents / Maltosides,,0.3
+ACY6M,ACY6M,Detergents,Maltosides,Detergents / Maltosides,,0.3
+ACY7M,ACY7M,Detergents,Maltosides,Detergents / Maltosides,,0.3
+ADDM,ADDM,Detergents,Maltosides,Detergents / Maltosides,,0.3
+ADM,ADM,Detergents,Maltosides,Detergents / Maltosides,,0.3
+ADMHM,ADMHM,Detergents,Maltosides,Detergents / Maltosides,,0.6
+ANM,ANM,Detergents,Maltosides,Detergents / Maltosides,,0.3
+AOM,AOM,Detergents,Maltosides,Detergents / Maltosides,,0.3
+APPM,APPM,Detergents,Maltosides,Detergents / Maltosides,,0.6
+ATM,ATM,Detergents,Maltosides,Detergents / Maltosides,,0.3
+AUDM,AUDM,Detergents,Maltosides,Detergents / Maltosides,,0.3
+B2UDM,B2UDM,Detergents,Maltosides,Detergents / Maltosides,,0.3
+BCY3M,BCY3M,Detergents,Maltosides,Detergents / Maltosides,,0.3
+BCY4M,BCY4M,Detergents,Maltosides,Detergents / Maltosides,,0.3
+BCY5M,BCY5M,Detergents,Maltosides,Detergents / Maltosides,,0.3
+BCY6M,BCY6M,Detergents,Maltosides,Detergents / Maltosides,,0.3
+BCY7M,BCY7M,Detergents,Maltosides,Detergents / Maltosides,,0.3
+BDDM,BDDM,Detergents,Maltosides,Detergents / Maltosides,,0.3
+BDM,BDM,Detergents,Maltosides,Detergents / Maltosides,,0.3
+BDMHM,BDMHM,Detergents,Maltosides,Detergents / Maltosides,,0.6
+BNM,BNM,Detergents,Maltosides,Detergents / Maltosides,,0.3
+BOM,BOM,Detergents,Maltosides,Detergents / Maltosides,,0.3
+BPPM,BPPM,Detergents,Maltosides,Detergents / Maltosides,,0.6
+BTM,BTM,Detergents,Maltosides,Detergents / Maltosides,,0.3
+BUDM,BUDM,Detergents,Maltosides,Detergents / Maltosides,,0.3
+DDMG,DDMG,Detergents,"N,N,-Dimethylglycines","Detergents / N,N,-Dimethylglycines",,0.3
+DOMG,DOMG,Detergents,"N,N,-Dimethylglycines","Detergents / N,N,-Dimethylglycines",,0.3
+BBCYG,BBCYG,Detergents,Neopentyl Glycols,Detergents / Neopentyl Glycols,,0.6
+BBPHG,BBPHG,Detergents,Neopentyl Glycols,Detergents / Neopentyl Glycols,,0.6
+BDMNG,BDMNG,Detergents,Neopentyl Glycols,Detergents / Neopentyl Glycols,,0.6
+BLMNG,BLMNG,Detergents,Neopentyl Glycols,Detergents / Neopentyl Glycols,,0.6
+BOGNG,BOGNG,Detergents,Neopentyl Glycols,Detergents / Neopentyl Glycols,,0.6
+BOING,BOING,Detergents,Neopentyl Glycols,Detergents / Neopentyl Glycols,,0.65
+BOTGNG,BOTGNG,Detergents,Neopentyl Glycols,Detergents / Neopentyl Glycols,,0.55
+C5MNG,C5MNG,Detergents,Neopentyl Glycols,Detergents / Neopentyl Glycols,,0.6
+C6MNG,C6MNG,Detergents,Neopentyl Glycols,Detergents / Neopentyl Glycols,,0.6
+SMDD,SMDD,Detergents,Neopentyl Glycols,Detergents / Neopentyl Glycols,,0.3
+LMPG,LMPG,Detergents,Phosphatidylglycerols,Detergents / Phosphatidylglycerols,,0.3
+LPPG,LPPG,Detergents,Phosphatidylglycerols,Detergents / Phosphatidylglycerols,,0.3
+C6DHPC,C6DHPC,Detergents,Phosphocholines,Detergents / Phosphocholines,,0.6
+C7DHPC,C7DHPC,Detergents,Phosphocholines,Detergents / Phosphocholines,,0.6
+CYFOS3,CYFOS3,Detergents,Phosphocholines,Detergents / Phosphocholines,,0.3
+CYFOS4,CYFOS4,Detergents,Phosphocholines,Detergents / Phosphocholines,,0.3
+CYFOS5,CYFOS5,Detergents,Phosphocholines,Detergents / Phosphocholines,,0.3
+CYFOS6,CYFOS6,Detergents,Phosphocholines,Detergents / Phosphocholines,,0.3
+CYFOS7,CYFOS7,Detergents,Phosphocholines,Detergents / Phosphocholines,,0.3
+FOIS11,FOIS11,Detergents,Phosphocholines,Detergents / Phosphocholines,,0.6
+FOIS9,FOIS9,Detergents,Phosphocholines,Detergents / Phosphocholines,,0.6
+FOS10,FOS10,Detergents,Phosphocholines,Detergents / Phosphocholines,,0.3
+FOS12,FOS12 (DPC),Detergents,Phosphocholines,Detergents / Phosphocholines,,0.3
+FOS13,FOS13,Detergents,Phosphocholines,Detergents / Phosphocholines,,0.3
+FOS14,FOS14 (TPC),Detergents,Phosphocholines,Detergents / Phosphocholines,,0.3
+FOS15,FOS15,Detergents,Phosphocholines,Detergents / Phosphocholines,,0.3
+FOS16,FOS16,Detergents,Phosphocholines,Detergents / Phosphocholines,,0.3
+LPC12,LPC12,Detergents,Phosphocholines,Detergents / Phosphocholines,,0.3
+LPC14,LPC14,Detergents,Phosphocholines,Detergents / Phosphocholines,,0.3
+LPC16,LPC16,Detergents,Phosphocholines,Detergents / Phosphocholines,,0.3
+UFOS10,UFOS10,Detergents,Phosphocholines,Detergents / Phosphocholines,,0.3
+AHTG,AHTG,Detergents,Thio Glucosides,Detergents / Thio Glucosides,,0.3
+AOTG,AOTG,Detergents,Thio Glucosides,Detergents / Thio Glucosides,,0.3
+BHTG,BHTG,Detergents,Thio Glucosides,Detergents / Thio Glucosides,,0.3
+BOTG,BOTG,Detergents,Thio Glucosides,Detergents / Thio Glucosides,,0.3
+ADDTM,ADDTM,Detergents,Thio Maltosides,Detergents / Thio Maltosides,,0.3
+ADTM,ADTM,Detergents,Thio Maltosides,Detergents / Thio Maltosides,,0.3
+ANTM,ANTM,Detergents,Thio Maltosides,Detergents / Thio Maltosides,,0.3
+AOTM,AOTM,Detergents,Thio Maltosides,Detergents / Thio Maltosides,,0.3
+AUDTM,AUDTM,Detergents,Thio Maltosides,Detergents / Thio Maltosides,,0.3
+BDDTM,BDDTM,Detergents,Thio Maltosides,Detergents / Thio Maltosides,,0.3
+BDTM,BDTM,Detergents,Thio Maltosides,Detergents / Thio Maltosides,,0.3
+BNTM,BNTM,Detergents,Thio Maltosides,Detergents / Thio Maltosides,,0.3
+BOTM,BOTM,Detergents,Thio Maltosides,Detergents / Thio Maltosides,,0.3
+BUDTM,BUDTM,Detergents,Thio Maltosides,Detergents / Thio Maltosides,,0.3
+SDS,SDS,Detergents,Other,Detergents / Sulfates,,0.3
+EICO,EICO,Fatty acids,Monounsaturated,Fatty Acids,20:1 (Δ11),0.3
+EICOP,EICOP,Fatty acids,Monounsaturated,Fatty Acids,20:1 (Δ11),0.3
+ERU,ERU,Fatty acids,Monounsaturated,Fatty Acids,22:1 (Δ13),0.3
+ERUP,ERUP,Fatty acids,Monounsaturated,Fatty Acids,22:1 (Δ13),0.3
+MYRO,MYRO,Fatty acids,Monounsaturated,Fatty Acids,14:1 (Δ9),0.3
+MYROP,MYROP,Fatty acids,Monounsaturated,Fatty Acids,14:1 (Δ9),0.3
+NER,NER,Fatty acids,Monounsaturated,Fatty Acids,24:1 (Δ15),0.3
+NERP,NERP,Fatty acids,Monounsaturated,Fatty Acids,24:1 (Δ15),0.3
+OLE,OLE,Fatty acids,Monounsaturated,Fatty Acids,18:1 (Δ9),0.3
+OLEP,OLEP,Fatty acids,Monounsaturated,Fatty Acids,18:1 (Δ9),0.3
+PALO,PALO,Fatty acids,Monounsaturated,Fatty Acids,16:1 (Δ9),0.3
+PALOP,PALOP,Fatty acids,Monounsaturated,Fatty Acids,16:1 (Δ9),0.3
+ADR,ADR,Fatty acids,Polyunsaturated,Fatty Acids,"22:4 (Δ7,10,13,16)",0.3
+ADRP,ADRP,Fatty acids,Polyunsaturated,Fatty Acids,"22:4 (Δ7,10,13,16)",0.3
+ALIN,ALIN,Fatty acids,Polyunsaturated,Fatty Acids,"18:3 (Δ9,12,15)",0.3
+ALINP,ALINP,Fatty acids,Polyunsaturated,Fatty Acids,"18:3 (Δ9,12,15)",0.3
+ARAN,ARAN,Fatty acids,Polyunsaturated,Fatty Acids,"20:4 (Δ5,8,11,14)",0.3
+ARANP,ARANP,Fatty acids,Polyunsaturated,Fatty Acids,"20:4 (Δ5,8,11,14)",0.3
+DDA,DDA,Fatty acids,Polyunsaturated,Fatty Acids,"22:2 (Δ13,16)",0.3
+DDAP,DDAP,Fatty acids,Polyunsaturated,Fatty Acids,"22:2 (Δ13,16)",0.3
+DGLA,DGLA,Fatty acids,Polyunsaturated,Fatty Acids,"20:3 (Δ8,11,14)",0.3
+DGLAP,DGLAP,Fatty acids,Polyunsaturated,Fatty Acids,"20:3 (Δ8,11,14)",0.3
+DHA,DHA,Fatty acids,Polyunsaturated,Fatty Acids,"22:6 (Δ4,7,10,13,16,19)",0.3
+DHAP,DHAP,Fatty acids,Polyunsaturated,Fatty Acids,"22:6 (Δ4,7,10,13,16,19)",0.3
+DPA,DPA,Fatty acids,Polyunsaturated,Fatty Acids,"22:5 (Δ7,10,13,16,19)",0.3
+DPAP,DPAP,Fatty acids,Polyunsaturated,Fatty Acids,"22:5 (Δ7,10,13,16,19)",0.3
+DPT,DPT,Fatty acids,Polyunsaturated,Fatty Acids,"22:5 (Δ4,7,10,13,16)",0.3
+DPTP,DPTP,Fatty acids,Polyunsaturated,Fatty Acids,"22:5 (Δ4,7,10,13,16)",0.3
+EDA,EDA,Fatty acids,Polyunsaturated,Fatty Acids,"20:2 (Δ11,14)",0.3
+EDAP,EDAP,Fatty acids,Polyunsaturated,Fatty Acids,"20:2 (Δ11,14)",0.3
+EPA,EPA,Fatty acids,Polyunsaturated,Fatty Acids,"20:5 (Δ5,8,11,14,17)",0.3
+EPAP,EPAP,Fatty acids,Polyunsaturated,Fatty Acids,"20:5 (Δ5,8,11,14,17)",0.3
+ETA,ETA,Fatty acids,Polyunsaturated,Fatty Acids,"20:4 (Δ8,11,14,17)",0.3
+ETAP,ETAP,Fatty acids,Polyunsaturated,Fatty Acids,"20:4 (Δ8,11,14,17)",0.3
+ETE,ETE,Fatty acids,Polyunsaturated,Fatty Acids,"20:3 (Δ11,14,17)",0.3
+ETEP,ETEP,Fatty acids,Polyunsaturated,Fatty Acids,"20:3 (Δ11,14,17)",0.3
+GLA,GLA,Fatty acids,Polyunsaturated,Fatty Acids,"18:3 (Δ6,9,12)",0.3
+GLAP,GLAP,Fatty acids,Polyunsaturated,Fatty Acids,"18:3 (Δ6,9,12)",0.3
+HPA,HPA,Fatty acids,Polyunsaturated,Fatty Acids,"21:5 (Δ6,9,12,15,18)",0.3
+HPAP,HPAP,Fatty acids,Polyunsaturated,Fatty Acids,"21:5 (Δ6,9,12,15,18)",0.3
+HTA,HTA,Fatty acids,Polyunsaturated,Fatty Acids,"16:3 (Δ7,10,13)",0.3
+HTAP,HTAP,Fatty acids,Polyunsaturated,Fatty Acids,"16:3 (Δ7,10,13)",0.3
+LIN,LIN,Fatty acids,Polyunsaturated,Fatty Acids,"18:2 (Δ9,12)",0.3
+LINP,LINP,Fatty acids,Polyunsaturated,Fatty Acids,"18:2 (Δ9,12)",0.3
+MEA,MEA,Fatty acids,Polyunsaturated,Fatty Acids,"20:3 (Δ5,8,11)",0.3
+MEAP,MEAP,Fatty acids,Polyunsaturated,Fatty Acids,"20:3 (Δ5,8,11)",0.3
+SDA,SDA,Fatty acids,Polyunsaturated,Fatty Acids,"18:4 (Δ6,9,12,15)",0.3
+SDAP,SDAP,Fatty acids,Polyunsaturated,Fatty Acids,"18:4 (Δ6,9,12,15)",0.3
+THA,THA,Fatty acids,Polyunsaturated,Fatty Acids,"24:6 (Δ6,9,12,15,18,21)",0.3
+THAP,THAP,Fatty acids,Polyunsaturated,Fatty Acids,"24:6 (Δ6,9,12,15,18,21)",0.3
+TPA,TPA,Fatty acids,Polyunsaturated,Fatty Acids,"24:5 (Δ9,12,15,18,21)",0.3
+TPAP,TPAP,Fatty acids,Polyunsaturated,Fatty Acids,"24:5 (Δ9,12,15,18,21)",0.3
+TPT,TPT,Fatty acids,Polyunsaturated,Fatty Acids,"24:5 (Δ6,9,12,15,18)",0.3
+TPTP,TPTP,Fatty acids,Polyunsaturated,Fatty Acids,"24:5 (Δ6,9,12,15,18)",0.3
+TTA,TTA,Fatty acids,Polyunsaturated,Fatty Acids,"24:4 (Δ9,12,15,18)",0.3
+TTAP,TTAP,Fatty acids,Polyunsaturated,Fatty Acids,"24:4 (Δ9,12,15,18)",0.3
+ARA,ARA,Fatty acids,Saturated,Fatty Acids,20:0,0.3
+ARAP,ARAP,Fatty acids,Saturated,Fatty Acids,20:0,0.3
+BEH,BEH,Fatty acids,Saturated,Fatty Acids,22:0,0.3
+BEHP,BEHP,Fatty acids,Saturated,Fatty Acids,22:0,0.3
+LAU,LAU,Fatty acids,Saturated,Fatty Acids,12:0,0.3
+LAUP,LAUP,Fatty acids,Saturated,Fatty Acids,12:0,0.3
+LIGN,LIGN,Fatty acids,Saturated,Fatty Acids,24:0,0.3
+LIGNP,LIGNP,Fatty acids,Saturated,Fatty Acids,24:0,0.3
+MYR,MYR,Fatty acids,Saturated,Fatty Acids,14:0,0.3
+MYRP,MYRP,Fatty acids,Saturated,Fatty Acids,14:0,0.3
+PAL,PAL,Fatty acids,Saturated,Fatty Acids,16:0,0.3
+PALP,PALP,Fatty acids,Saturated,Fatty Acids,16:0,0.3
+STE,STE,Fatty acids,Saturated,Fatty Acids,18:0,0.3
+STEP,STEP,Fatty acids,Saturated,Fatty Acids,18:0,0.3
+TRI,TRI,Fatty acids,Saturated,Fatty Acids,23:0,0.3
+TRIP,TRIP,Fatty acids,Saturated,Fatty Acids,23:0,0.3
+DAGL,DAGL,Glycerolipids,DAG,DAG (diacylglycerol) Lipids,20:4 / 20:4,0.728
+DEGL,DEGL,Glycerolipids,DAG,DAG (diacylglycerol) Lipids,22:1 / 22:1,0.674
+DGGL,DGGL,Glycerolipids,DAG,DAG (diacylglycerol) Lipids,20:1 / 20:1,0.674
+DIGL,DIGL,Glycerolipids,DAG,DAG (diacylglycerol) Lipids,18:3 / 18:3,0.674
+DLGL,DLGL,Glycerolipids,DAG,DAG (diacylglycerol) Lipids,12:0 / 12:0,0.572
+DMGL,DMGL,Glycerolipids,DAG,DAG (diacylglycerol) Lipids,14:0 / 14:0,0.635
+DNGL,DNGL,Glycerolipids,DAG,DAG (diacylglycerol) Lipids,24:1 / 24:1,0.674
+DOGL,DOGL,Glycerolipids,DAG,DAG (diacylglycerol) Lipids,18:1 / 18:1,0.648
+DPGL,DPGL,Glycerolipids,DAG,DAG (diacylglycerol) Lipids,16:0 / 16:0,0.63
+DSGL,DSGL,Glycerolipids,DAG,DAG (diacylglycerol) Lipids,18:0 / 18:0,0.618
+DTGL,DTGL,Glycerolipids,DAG,DAG (diacylglycerol) Lipids,16:3 / 16:3,0.674
+DYGL,DYGL,Glycerolipids,DAG,DAG (diacylglycerol) Lipids,16:1 / 16:1,0.674
+LLGL,LLGL,Glycerolipids,DAG,DAG (diacylglycerol) Lipids,18:2 / 18:3,0.674
+PLGL,PLGL,Glycerolipids,DAG,DAG (diacylglycerol) Lipids,16:0 / 18:2,0.674
+POGL,POGL,Glycerolipids,DAG,DAG (diacylglycerol) Lipids,16:0 / 18:1,0.601
+PSGL,PSGL,Glycerolipids,DAG,DAG (diacylglycerol) Lipids,16:0 / 18:0,0.59
+SAGL,SAGL,Glycerolipids,DAG,DAG (diacylglycerol) Lipids,18:0 / 20:4,0.662
+SDGL,SDGL,Glycerolipids,DAG,DAG (diacylglycerol) Lipids,18:0 / 22:6,0.662
+SLGL,SLGL,Glycerolipids,DAG,DAG (diacylglycerol) Lipids,18:0 / 18:2,0.674
+SOGL,SOGL,Glycerolipids,DAG,DAG (diacylglycerol) Lipids,18:0 / 18:1,0.588
+TIGL,TIGL,Glycerolipids,DAG,DAG (diacylglycerol) Lipids,18:3 / 16:3,0.674
+LLATG,LLATG,Glycerolipids,TAG,TAG (triacylglycerol) Lipids,18:2 / 18:2 / 20:0,0.9
+LLGTG,LLGTG,Glycerolipids,TAG,TAG (triacylglycerol) Lipids,18:2 / 18:2 / 20:1,0.9
+LLLTG,LLLTG,Glycerolipids,TAG,TAG (triacylglycerol) Lipids,18:2 / 18:2 / 18:2,0.9
+LLNTG,LLNTG,Glycerolipids,TAG,TAG (triacylglycerol) Lipids,18:2 / 18:2 / 18:3,0.9
+LNNTG,LNNTG,Glycerolipids,TAG,TAG (triacylglycerol) Lipids,18:2 / 18:3 / 18:3,0.9
+LOSTG,LOSTG,Glycerolipids,TAG,TAG (triacylglycerol) Lipids,18:2 / 18:1 / 18:0,0.9
+NNNTG,NNNTG,Glycerolipids,TAG,TAG (triacylglycerol) Lipids,18:3 / 18:3 / 18:3,0.9
+OLATG,OLATG,Glycerolipids,TAG,TAG (triacylglycerol) Lipids,18:1 / 18:2 / 20:0,0.9
+OLGTG,OLGTG,Glycerolipids,TAG,TAG (triacylglycerol) Lipids,18:1 / 18:2 / 20:1,0.9
+OLLTG,OLLTG,Glycerolipids,TAG,TAG (triacylglycerol) Lipids,18:1 / 18:2 / 18:2,0.9
+OLNTG,OLNTG,Glycerolipids,TAG,TAG (triacylglycerol) Lipids,18:1 / 18:2 / 18:3,0.9
+ONATG,ONATG,Glycerolipids,TAG,TAG (triacylglycerol) Lipids,18:1 / 18:3 / 20:0,0.9
+ONNTG,ONNTG,Glycerolipids,TAG,TAG (triacylglycerol) Lipids,18:1 / 18:3 / 18:3,0.9
+OOLTG,OOLTG,Glycerolipids,TAG,TAG (triacylglycerol) Lipids,18:1 / 18:1 / 18:2,0.9
+OONTG,OONTG,Glycerolipids,TAG,TAG (triacylglycerol) Lipids,18:1 / 18:1 / 18:3,0.9
+OOOTG,OOOTG,Glycerolipids,TAG,TAG (triacylglycerol) Lipids,18:1 / 18:1 / 18:1,0.9
+OPOTG,OPOTG,Glycerolipids,TAG,TAG (triacylglycerol) Lipids,18:1 / 16:0 / 18:1,0.9
+PLATG,PLATG,Glycerolipids,TAG,TAG (triacylglycerol) Lipids,16:0 / 18:2 / 20:0,0.9
+PLLTG,PLLTG,Glycerolipids,TAG,TAG (triacylglycerol) Lipids,16:0 / 18:2 / 18:2,0.9
+PLNTG,PLNTG,Glycerolipids,TAG,TAG (triacylglycerol) Lipids,16:0 / 18:2 / 18:3,0.9
+PNNTG,PNNTG,Glycerolipids,TAG,TAG (triacylglycerol) Lipids,16:0 / 18:3 / 18:3,0.9
+POLTG,POLTG,Glycerolipids,TAG,TAG (triacylglycerol) Lipids,16:0 / 18:1 / 18:2,0.9
+PONTG,PONTG,Glycerolipids,TAG,TAG (triacylglycerol) Lipids,16:0 / 18:1 / 18:3,0.9
+POOTG,POOTG,Glycerolipids,TAG,TAG (triacylglycerol) Lipids,16:0 / 18:1 / 18:1,0.9
+POSTG,POSTG,Glycerolipids,TAG,TAG (triacylglycerol) Lipids,16:0 / 18:1 / 18:0,0.9
+PPLTG,PPLTG,Glycerolipids,TAG,TAG (triacylglycerol) Lipids,16:0 / 16:0 / 18:2,0.9
+PPNTG,PPNTG,Glycerolipids,TAG,TAG (triacylglycerol) Lipids,16:0 / 16:0 / 18:3,0.9
+PPOTG,PPOTG,Glycerolipids,TAG,TAG (triacylglycerol) Lipids,16:0 / 16:0 / 18:1,0.9
+PPPTG,PPPTG,Glycerolipids,TAG,TAG (triacylglycerol) Lipids,16:0 / 16:0 / 16:0,0.9
+PSLTG,PSLTG,Glycerolipids,TAG,TAG (triacylglycerol) Lipids,16:0 / 18:0 / 18:2,0.9
+PSOTG,PSOTG,Glycerolipids,TAG,TAG (triacylglycerol) Lipids,16:0 / 18:0 / 18:1,0.9
+SLATG,SLATG,Glycerolipids,TAG,TAG (triacylglycerol) Lipids,18:0 / 18:2 / 20:0,0.9
+SLGTG,SLGTG,Glycerolipids,TAG,TAG (triacylglycerol) Lipids,18:0 / 18:2 / 20:1,0.9
+SLLTG,SLLTG,Glycerolipids,TAG,TAG (triacylglycerol) Lipids,18:0 / 18:2 / 18:2,0.9
+SLNTG,SLNTG,Glycerolipids,TAG,TAG (triacylglycerol) Lipids,18:0 / 18:2 / 18:3,0.9
+SNGTG,SNGTG,Glycerolipids,TAG,TAG (triacylglycerol) Lipids,18:0 / 18:3 / 20:1,0.9
+SNLTG,SNLTG,Glycerolipids,TAG,TAG (triacylglycerol) Lipids,18:0 / 18:3 / 18:2,0.9
+SOLTG,SOLTG,Glycerolipids,TAG,TAG (triacylglycerol) Lipids,18:0 / 18:1 / 18:2,0.9
+SONTG,SONTG,Glycerolipids,TAG,TAG (triacylglycerol) Lipids,18:0 / 18:1 / 18:3,0.9
+SOOTG,SOOTG,Glycerolipids,TAG,TAG (triacylglycerol) Lipids,18:0 / 18:1 / 18:1,0.9
+SPOTG,SPOTG,Glycerolipids,TAG,TAG (triacylglycerol) Lipids,18:0 / 16:0 / 18:1,0.9
+MEN7,MEN7,Quinones and quinols,Menaquinones,Ubiquinone/Ubiquinol & Archaeal Lipids,28:7,0.5
+MEN8,MEN8,Quinones and quinols,Menaquinones,Ubiquinone/Ubiquinol & Archaeal Lipids,32:8,0.5
+MEN9,MEN9,Quinones and quinols,Menaquinones,Ubiquinone/Ubiquinol & Archaeal Lipids,36:9,0.5
+UQOL1,UQOL1,Quinones and quinols,Ubiquinols,Ubiquinone/Ubiquinol & Archaeal Lipids,1ME4:1,0.64
+UQOL10,UQOL10,Quinones and quinols,Ubiquinols,Ubiquinone/Ubiquinol & Archaeal Lipids,10ME40:10,0.64
+UQOL2,UQOL2,Quinones and quinols,Ubiquinols,Ubiquinone/Ubiquinol & Archaeal Lipids,2ME8:2,0.64
+UQOL3,UQOL3,Quinones and quinols,Ubiquinols,Ubiquinone/Ubiquinol & Archaeal Lipids,3ME12:3,0.64
+UQOL4,UQOL4,Quinones and quinols,Ubiquinols,Ubiquinone/Ubiquinol & Archaeal Lipids,4ME16:4,0.64
+UQOL5,UQOL5,Quinones and quinols,Ubiquinols,Ubiquinone/Ubiquinol & Archaeal Lipids,5ME20:5,0.64
+UQOL6,UQOL6,Quinones and quinols,Ubiquinols,Ubiquinone/Ubiquinol & Archaeal Lipids,6ME24:6,0.64
+UQOL7,UQOL7,Quinones and quinols,Ubiquinols,Ubiquinone/Ubiquinol & Archaeal Lipids,7ME28:7,0.64
+UQOL8,UQOL8,Quinones and quinols,Ubiquinols,Ubiquinone/Ubiquinol & Archaeal Lipids,8ME32:8,0.64
+UQOL9,UQOL9,Quinones and quinols,Ubiquinols,Ubiquinone/Ubiquinol & Archaeal Lipids,9ME36:9,0.64
+UQ1,UQ1,Quinones and quinols,Ubiquinones,Ubiquinone/Ubiquinol & Archaeal Lipids,1ME4:1,0.64
+UQ10,UQ10,Quinones and quinols,Ubiquinones,Ubiquinone/Ubiquinol & Archaeal Lipids,10ME40:10,0.64
+UQ2,UQ2,Quinones and quinols,Ubiquinones,Ubiquinone/Ubiquinol & Archaeal Lipids,2ME8:2,0.64
+UQ3,UQ3,Quinones and quinols,Ubiquinones,Ubiquinone/Ubiquinol & Archaeal Lipids,3ME12:3,0.64
+UQ4,UQ4,Quinones and quinols,Ubiquinones,Ubiquinone/Ubiquinol & Archaeal Lipids,4ME16:4,0.64
+UQ5,UQ5,Quinones and quinols,Ubiquinones,Ubiquinone/Ubiquinol & Archaeal Lipids,5ME20:5,0.64
+UQ6,UQ6,Quinones and quinols,Ubiquinones,Ubiquinone/Ubiquinol & Archaeal Lipids,6ME24:6,0.64
+UQ7,UQ7,Quinones and quinols,Ubiquinones,Ubiquinone/Ubiquinol & Archaeal Lipids,7ME28:7,0.64
+UQ8,UQ8,Quinones and quinols,Ubiquinones,Ubiquinone/Ubiquinol & Archaeal Lipids,8ME32:8,0.64
+UQ9,UQ9,Quinones and quinols,Ubiquinones,Ubiquinone/Ubiquinol & Archaeal Lipids,9ME36:9,0.64
+MKOL8,MKOL8,Quinones and quinols,Other,Ubiquinone/Ubiquinol & Archaeal Lipids,32:8,0.5
+CER160,CER160,Sphingolipids,Ceramides,SM (sphingo) and Ceramide Lipids,18:1 / 16:0,0.553
+CER180,CER180,Sphingolipids,Ceramides,SM (sphingo) and Ceramide Lipids,18:1 / 18:0,0.553
+CER181,CER181,Sphingolipids,Ceramides,SM (sphingo) and Ceramide Lipids,18:1 / 18:1,0.553
+CER200,CER200,Sphingolipids,Ceramides,SM (sphingo) and Ceramide Lipids,18:1 / 20:0,0.553
+CER220,CER220,Sphingolipids,Ceramides,SM (sphingo) and Ceramide Lipids,18:1 / 22:0,0.553
+CER240,CER240,Sphingolipids,Ceramides,SM (sphingo) and Ceramide Lipids,18:1 / 24:0,0.553
+CER241,CER241,Sphingolipids,Ceramides,SM (sphingo) and Ceramide Lipids,18:1 / 24:1,0.553
+CER3,CER3,Sphingolipids,Ceramides,SM (sphingo) and Ceramide Lipids,18:0 / 24:0,0.557
+CER6,CER6,Sphingolipids,Ceramides,SM (sphingo) and Ceramide Lipids,18:0 / 24:0,0.557
+DXCE,DXCE,Sphingolipids,Ceramides,Ceramides,d24:1 / 24:0,0.4375021
+XNCE,XNCE,Sphingolipids,Ceramides,Ceramides,d24:1 / 24:1,0.5211238
+DPG1,DPG1,Sphingolipids,Gangliosides,Gangliosides,d18:1 / 16:0,0.5614999
+DPG3,DPG3,Sphingolipids,Gangliosides,Gangliosides,d18:1 / 16:0,0.5234454
+DXG1,DXG1,Sphingolipids,Gangliosides,Gangliosides,d24:1 / 24:0,0.5361794
+DXG3,DXG3,Sphingolipids,Gangliosides,Gangliosides,d24:1 / 24:0,0.5224037
+PNG1,PNG1,Sphingolipids,Gangliosides,Gangliosides,d18:1 / 24:1,0.5194761
+PNG3,PNG3,Sphingolipids,Gangliosides,Gangliosides,d18:1 / 24:1,0.5348301
+XNG1,XNG1,Sphingolipids,Gangliosides,Gangliosides,d24:1 / 24:1,0.5752593
+XNG3,XNG3,Sphingolipids,Gangliosides,Gangliosides,d24:1 / 24:1,0.517234
+23SM,23SM,Sphingolipids,Sphingomyelins,SM (sphingo) and Ceramide Lipids,18:1 / 23:0,0.553
+ASM,ASM,Sphingolipids,Sphingomyelins,SM (sphingo) and Ceramide Lipids,18:1 / 20:0,0.554
+BNSM,BNSM,Sphingolipids,Sphingomyelins,Sphingomyelins,d22:1 / 24:1,0.5323607
+BSM,BSM,Sphingolipids,Sphingomyelins,SM (sphingo) and Ceramide Lipids,18:1 / 22:0,0.554
+DBSM,DBSM,Sphingolipids,Sphingomyelins,Sphingomyelins,d22:1 / 22:0,0.5383691
+DSM,DSM,Sphingolipids,Sphingomyelins,SM (sphingo) and Ceramide Lipids,18:0 / 24:0,0.554
+DXSM,DXSM,Sphingolipids,Sphingomyelins,Sphingomyelins,d24:1 / 24:0,0.5382075
+LSM,LSM,Sphingolipids,Sphingomyelins,SM (sphingo) and Ceramide Lipids,18:1 / 24:0,0.554
+NSM,NSM,Sphingolipids,Sphingomyelins,SM (sphingo) and Ceramide Lipids,18:1 / 24:1,0.554
+OSM,OSM,Sphingolipids,Sphingomyelins,SM (sphingo) and Ceramide Lipids,18:1 / 18:1,0.554
+PGSM,PGSM,Sphingolipids,Sphingomyelins,Sphingomyelins,d18:1 / 20:1,0.5474694
+PSM,PSM,Sphingolipids,Sphingomyelins,SM (sphingo) and Ceramide Lipids,18:1 / 16:0,0.554
+SSM,SSM,Sphingolipids,Sphingomyelins,SM (sphingo) and Ceramide Lipids,18:1 / 18:0,0.553
+TSM,TSM,Sphingolipids,Sphingomyelins,SM (sphingo) and Ceramide Lipids,18:0 / 22:0,0.554
+XNSM,XNSM,Sphingolipids,Sphingomyelins,Sphingomyelins,d24:1 / 24:1,0.539511
+PGCAMP,Palmitoyl Campesteryl Glucoside,Sterols,Acylated steryl glucosides,Sterols,,0.6
+PGSITO,Palmitoyl Sitosteryl Glucoside,Sterols,Acylated steryl glucosides,Sterols,,0.6
+PGSTIG,Palmitoyl Stigmasteryl Glucoside,Sterols,Acylated steryl glucosides,Sterols,,0.6
+CHSD,Cholesteryl HemiSuccinate (deprotonated),Sterols,Cholesteryl hemisuccinate,Sterols,,0.4
+CHSP,Cholesteryl HemiSuccinate (protonated),Sterols,Cholesteryl hemisuccinate,Sterols,,0.4
+CAMP,Campesterol,Sterols,Free sterols,Sterols,,0.4
+CHL1,Cholesterol,Sterols,Free sterols,Sterols,,0.4
+ERG,Ergosterol,Sterols,Free sterols,Sterols,,0.4
+LANO,Lanosterol,Sterols,Free sterols,Sterols,,0.4
+SITO,β-Sitosterol,Sterols,Free sterols,Sterols,,0.4
+STIG,Stigmasterol,Sterols,Free sterols,Sterols,,0.4
+GCAMP,Campesteryl Glucoside,Sterols,Steryl glucosides,Sterols,,0.4
+GSITO,Sitosteryl Glucoside,Sterols,Steryl glucosides,Sterols,,0.4
+GSTIG,Stigmasteryl Glucoside,Sterols,Steryl glucosides,Sterols,,0.4

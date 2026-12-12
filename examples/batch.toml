@@ -1,0 +1,10 @@
+format_version = 3
+token = "REPLACE_WITH_PURCHASED_TOKEN"
+
+[[components.selections]]
+file = "batch.sdf"
+models = [1, 2, 3]
+ligand_selection = "all"
+
+[assembly]
+add_solvent = false

@@ -1,0 +1,10 @@
+format_version = 3
+token = "REPLACE_WITH_PURCHASED_TOKEN"
+
+[[components.selections]]
+file = "ligand.sdf"
+models = [1]
+ligand_selection = "all"
+
+[assembly]
+add_solvent = false
