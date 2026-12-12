@@ -2,6 +2,8 @@
 
 <!-- mcp-name: io.github.yesint/molar-builder-mcp -->
 
+[PyPI](https://pypi.org/project/molar-builder-mcp/) · [Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.yesint%2Fmolar-builder-mcp/versions/latest)
+
 Prepare molecular dynamics systems for GROMACS from an AI assistant or the command line. MolAR Builder supports proteins, small molecules, lipid bilayers, post-translational modifications, glycans, water and ions. You can also use it to generate ligand topologies from a multi-record SDF.
 
 [Install in your editor](https://molar-builder-rust-production-439771002960.europe-west1.run.app/mcp) · [Open MolAR Builder](https://molar-builder-rust-production-439771002960.europe-west1.run.app/) · [Get credits](https://molar-builder-rust-production-439771002960.europe-west1.run.app/credits) · [Project examples](https://github.com/yesint/molar_builder_mcp/tree/main/examples)
